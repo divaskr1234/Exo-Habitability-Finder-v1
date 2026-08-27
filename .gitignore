@@ -1,0 +1,4 @@
+*.slnx
+*.pyproj
+.vs/
+__pycache__/
